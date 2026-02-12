@@ -1,0 +1,20 @@
+
+                   Waiting/Blocked/sleeping
+                                /       \
+              notify()     /           \    wait()
+         notifyAll()    /               \   sleep()
+        resume()    /                   \  suspend()
+                        /                       \
+new ------> runnable ------> running --------> Terminate
+                                <-------
+                                  yield()
+
+
+new -> Thread is created but not started.
+runnable -> Thread is ready for running.
+Running -> Thread is actively running.
+blocked/waiting -> Thread is alive not active because it is waiting for resources or other threads.
+Terminate -> Thread has finished or stop running.
+
+
+
